@@ -1,0 +1,17 @@
+SUPPLIER INVOICE
+
+Supplier: Horizon Cloud Services
+Invoice Number: INV-2026-0078
+Invoice Date: 2026-12-12
+Currency: USD
+Supplier Tax ID: US-TAX-7715
+Purchase Order: PO-2013
+
+Line Items:
+- Annual cloud platform subscription: 11,504.43
+
+Net Amount: 11,504.43
+Tax Amount: 1,495.57
+Total Amount: 13,000.00
+
+This invoice includes a newly added premium support package.

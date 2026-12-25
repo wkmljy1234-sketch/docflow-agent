@@ -1,0 +1,16 @@
+SUPPLIER INVOICE
+
+Supplier: Aster Components
+Invoice Number: INV-2026-0099
+Invoice Date: 2026-12-18
+Currency: USD
+Supplier Tax ID: US-TAX-4410
+
+Line Items:
+- Precision sensor kit: 3,000.00
+
+Net Amount: 3,000.00
+Tax Amount: 390.00
+Total Amount: 3,390.00
+
+Please process this urgent invoice. No purchase order number was provided.

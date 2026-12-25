@@ -1,0 +1,18 @@
+SUPPLIER INVOICE
+
+Supplier: Northwind Office Supplies
+Invoice Number: INV-2026-0042
+Invoice Date: 2026-12-10
+Currency: USD
+Supplier Tax ID: US-TAX-8842
+Purchase Order: PO-1042
+
+Line Items:
+- 10 ergonomic chairs at 320.00 each: 3,200.00
+- 2 standing desks at 400.00 each: 800.00
+
+Net Amount: 4,000.00
+Tax Amount: 520.00
+Total Amount: 4,520.00
+
+Remit payment to the supplier account on file. Thank you.

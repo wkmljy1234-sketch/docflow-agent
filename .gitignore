@@ -1,0 +1,19 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Local data and logs
+*.log
+.DS_Store
+.cache/
+artifacts/

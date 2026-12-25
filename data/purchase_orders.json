@@ -1,0 +1,29 @@
+[
+  {
+    "po_number": "PO-1042",
+    "supplier_name": "Northwind Office Supplies",
+    "tax_id": "US-TAX-8842",
+    "authorized_amount": 4520.00,
+    "currency": "USD",
+    "cost_center": "WORKPLACE",
+    "status": "open"
+  },
+  {
+    "po_number": "PO-2013",
+    "supplier_name": "Horizon Cloud Services",
+    "tax_id": "US-TAX-7715",
+    "authorized_amount": 12000.00,
+    "currency": "USD",
+    "cost_center": "IT-INFRA",
+    "status": "open"
+  },
+  {
+    "po_number": "PO-3050",
+    "supplier_name": "Bright Path Catering",
+    "tax_id": "US-TAX-3050",
+    "authorized_amount": 2400.00,
+    "currency": "USD",
+    "cost_center": "PEOPLE-OPS",
+    "status": "open"
+  }
+]

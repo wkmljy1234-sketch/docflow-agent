@@ -1,0 +1,15 @@
+SUPPLIER INVOICE
+
+Supplier: Bright Path Catering
+Invoice Number: INV-2026-0102
+Invoice Date: 2026-12-19
+Currency: USD
+Supplier Tax ID: US-TAX-3099
+Purchase Order: PO-3050
+
+Line Items:
+- Team appreciation lunch: 2,000.00
+
+Net Amount: 2,000.00
+Tax Amount: 200.00
+Total Amount: 2,200.00

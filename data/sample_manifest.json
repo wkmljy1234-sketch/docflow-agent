@@ -1,0 +1,22 @@
+{
+  "clean": {
+    "title": "资料齐全的办公用品发票",
+    "filename": "clean_invoice.txt",
+    "expected": "低风险，金额与采购订单一致"
+  },
+  "overcharge": {
+    "title": "金额超过采购订单的云服务发票",
+    "filename": "overcharge_invoice.txt",
+    "expected": "高风险，超出授权金额 1,000.00"
+  },
+  "missing_po": {
+    "title": "缺少采购订单号的传感器发票",
+    "filename": "missing_po_invoice.txt",
+    "expected": "高风险，超过 1,000.00 的发票必须提供采购订单"
+  },
+  "tax_mismatch": {
+    "title": "供应商税号不一致的餐饮发票",
+    "filename": "tax_mismatch_invoice.txt",
+    "expected": "高风险，税号与采购订单不一致"
+  }
+}

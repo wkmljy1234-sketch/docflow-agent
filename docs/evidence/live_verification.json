@@ -1,0 +1,100 @@
+{
+  "captured_at": "2026-12-25",
+  "service_checks": {
+    "postgres": true,
+    "redis": true,
+    "mcp_tool_count": 5
+  },
+  "workflows": [
+    {
+      "id": "de4d683f-52ef-42b2-912b-a49aa62ff63a",
+      "filename": "tax_mismatch_invoice.txt",
+      "status": "pending_approval",
+      "risk_level": "high",
+      "recommended_action": "hold_for_review",
+      "assigned_to": "Finance Manager",
+      "failed_checks": [
+        "tax_id_match"
+      ],
+      "approval_status": "pending",
+      "erp_posting": null,
+      "audit_event_types": [
+        "document_uploaded",
+        "approval_task_created",
+        "analysis_completed"
+      ],
+      "notifications": 0
+    },
+    {
+      "id": "a1142b18-5676-4df1-bdfd-3e2944d787e5",
+      "filename": "missing_po_invoice.txt",
+      "status": "pending_approval",
+      "risk_level": "high",
+      "recommended_action": "hold_for_review",
+      "assigned_to": "Finance Manager",
+      "failed_checks": [
+        "purchase_order_required"
+      ],
+      "approval_status": "pending",
+      "erp_posting": null,
+      "audit_event_types": [
+        "document_uploaded",
+        "approval_task_created",
+        "analysis_completed"
+      ],
+      "notifications": 0
+    },
+    {
+      "id": "f02a79bb-cbc9-41a1-aada-15d4eab8a1ab",
+      "filename": "overcharge_invoice.txt",
+      "status": "rejected",
+      "risk_level": "high",
+      "recommended_action": "hold_for_review",
+      "assigned_to": "Finance Manager",
+      "failed_checks": [
+        "authorized_amount"
+      ],
+      "approval_status": "rejected",
+      "erp_posting": null,
+      "audit_event_types": [
+        "document_uploaded",
+        "approval_task_created",
+        "analysis_completed",
+        "human_decision",
+        "notification_simulated"
+      ],
+      "notifications": 1
+    },
+    {
+      "id": "8adbd89c-51d9-4ce5-bf5f-092a22e67252",
+      "filename": "clean_invoice.txt",
+      "status": "completed",
+      "risk_level": "low",
+      "recommended_action": "approve_for_payment",
+      "assigned_to": "Department Head",
+      "failed_checks": [],
+      "approval_status": "approved",
+      "erp_posting": {
+        "id": "4263b12e-fb4a-4f55-bf2a-edddad3ac4e2",
+        "amount": 4520.0,
+        "status": "posted",
+        "currency": "USD",
+        "po_number": "PO-1042",
+        "created_at": "2026-12-25T12:32:58.415980+00:00",
+        "workflow_id": "8adbd89c-51d9-4ce5-bf5f-092a22e67252",
+        "supplier_name": "Northwind Office Supplies",
+        "invoice_number": "INV-2026-0042",
+        "idempotent_replay": false
+      },
+      "audit_event_types": [
+        "document_uploaded",
+        "approval_task_created",
+        "analysis_completed",
+        "human_decision",
+        "invoice_posted",
+        "notification_simulated"
+      ],
+      "notifications": 1
+    }
+  ]
+}
