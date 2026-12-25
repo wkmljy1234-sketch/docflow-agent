@@ -139,21 +139,4 @@ cd frontend && npm run build
 | `GET /api/workflows/{id}` | 提取结果、规则、证据、审批与审计详情 |
 | `POST /api/workflows/{id}/decision` | 人工批准或驳回 |
 
-## 与 FDE 实习要求的对应关系
 
-- **Python 与工程基础**：类型化数据模型、纯函数规则引擎、异常状态、REST/JSON、SQL、审计与幂等。
-- **AI 应用**：LangGraph 工作流、Function Calling 风格的受约束结构化输出、MCP、RAG、文档提取与风险判断。
-- **全栈与数据**：FastAPI、React + TypeScript、PostgreSQL/pgvector、Redis、Docker Compose。
-- **交付能力**：可操作中文界面、API 文档、合成数据、架构图、测试、可重复验证证据。
-
-## 简历表述参考
-
-- 设计并实现人机协同发票审批 Agent，以 LangGraph 编排文档提取、pgvector 制度 RAG、模拟 ERP 查询、9 类确定性校验和审批任务创建；4 类合成场景均按预期路由风险与审批岗位。
-- 将 5 个业务能力封装为 MCP 工具，并在工具服务端实现强制审批门与幂等入账；验证未审批请求被拒绝、重复审批返回 409、重复 ERP 请求复用同一 posting id。
-- 使用 FastAPI、React + TypeScript、PostgreSQL + pgvector、Redis 和 Docker 构建全栈演示，加入 Redis Dashboard 缓存、随机载荷审计、失败状态与人工决定记录。
-
-## 明确边界
-
-- ERP、邮件、审批人均为本地模拟数据，不连接真实付款、银行或企业邮箱。
-- PDF 仅支持可提取文字的文档；扫描图片 OCR、真实 SSO/RBAC、异步消息队列和云部署属于后续扩展，不在当前已实现范围内。
-- 页面和 README 不应把当前演示描述为生产财务系统或真实客户案例。
